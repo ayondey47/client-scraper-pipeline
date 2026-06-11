@@ -1,0 +1,152 @@
+[
+ {
+  "id": 40000000,
+  "created_at": "2026-06-03T09:00:00Z",
+  "text": "Metricly | Senior Python Developer | New York, NY<p>Help us scale machine learning models with TensorFlow and Python; experience with scikit-learn a plus. Email jobs@metricly.example</p>"
+ },
+ {
+  "id": 40000001,
+  "created_at": "2026-06-04T09:00:00Z",
+  "text": "Datawise | Full Stack Developer | New York, NY | $120k-$150k<p>Join our team to develop dashboards in Tableau, automate Excel reporting, and maintain ETL jobs. Email jobs@datawise.example</p>"
+ },
+ {
+  "id": 40000002,
+  "created_at": "2026-06-03T09:00:00Z",
+  "text": "PulseIQ | Data Analyst | New York, NY<p>Help us scale machine learning models with TensorFlow and Python; experience with scikit-learn a plus. Email jobs@pulseiq.example</p>"
+ },
+ {
+  "id": 40000003,
+  "created_at": "2026-06-06T09:00:00Z",
+  "text": "We're hiring at Brightloop for a Backend Engineer. Build React frontends backed by Node services; familiarity with TypeScript and GraphQL helpful."
+ },
+ {
+  "id": 40000004,
+  "created_at": "2026-06-07T09:00:00Z",
+  "text": "Ledgerly | Data Engineer | New York, NY | $90k-$110k<p>We are looking for someone to build data pipelines with Python and Pandas, write SQL against PostgreSQL, and deploy on AWS. Email jobs@ledgerly.example</p>"
+ },
+ {
+  "id": 40000005,
+  "created_at": "2026-06-06T09:00:00Z",
+  "text": "Datawise | Business Intelligence Analyst | Remote - US | $90k-$110k<p>Help us scale machine learning models with TensorFlow and Python; experience with scikit-learn a plus. Email jobs@datawise.example</p>"
+ },
+ {
+  "id": 40000006,
+  "created_at": "2026-06-06T09:00:00Z",
+  "text": "Nimbus Labs | Data Engineer | Remote - US | $120k-$150k<p>Help us scale machine learning models with TensorFlow and Python; experience with scikit-learn a plus. Email jobs@nimbuslabs.example</p>"
+ },
+ {
+  "id": 40000007,
+  "created_at": "2026-06-09T09:00:00Z",
+  "text": "Nimbus Labs | Data Analyst | New York, NY | USD 100,000 - 130,000<p>Help us scale machine learning models with TensorFlow and Python; experience with scikit-learn a plus. Email jobs@nimbuslabs.example</p>"
+ },
+ {
+  "id": 40000008,
+  "created_at": "2026-06-01T09:00:00Z",
+  "text": "Quanta Systems | Senior Python Developer | Remote | USD 100,000 - 130,000<p>You will design REST APIs in Django, optimize PostgreSQL queries, and own our Docker-based deploys. Email jobs@quantasystems.example</p>"
+ },
+ {
+  "id": 40000009,
+  "created_at": "2026-06-07T09:00:00Z",
+  "text": "CloudPeak | Financial Data Analyst | Remote / EU | USD 100,000 - 130,000<p>You will design REST APIs in Django, optimize PostgreSQL queries, and own our Docker-based deploys. Email jobs@cloudpeak.example</p>"
+ },
+ {
+  "id": 40000010,
+  "created_at": "2026-06-05T09:00:00Z",
+  "text": "Harborview Tech | QA Automation Engineer | Remote | competitive<p>Join our team to develop dashboards in Tableau, automate Excel reporting, and maintain ETL jobs. Email jobs@harborviewtech.example</p>"
+ },
+ {
+  "id": 40000011,
+  "created_at": "2026-06-04T09:00:00Z",
+  "text": "Datawise | DevOps Engineer | Remote<p>Automate financial reporting workflows using Excel, VBA, and Python scripts. Email jobs@datawise.example</p>"
+ },
+ {
+  "id": 40000012,
+  "created_at": "2026-06-02T09:00:00Z",
+  "text": "Quanta Systems | DevOps Engineer | Remote | USD 100,000 - 130,000<p>Build React frontends backed by Node services; familiarity with TypeScript and GraphQL helpful. Email jobs@quantasystems.example</p>"
+ },
+ {
+  "id": 40000013,
+  "created_at": "2026-06-07T09:00:00Z",
+  "text": "Vectorline | Full Stack Developer | Austin, TX | USD 100,000 - 130,000<p>You will design REST APIs in Django, optimize PostgreSQL queries, and own our Docker-based deploys. Email jobs@vectorline.example</p>"
+ },
+ {
+  "id": 40000014,
+  "created_at": "2026-06-07T09:00:00Z",
+  "text": "Vectorline | Full Stack Developer | Austin, TX | $90k-$110k<p>Build React frontends backed by Node services; familiarity with TypeScript and GraphQL helpful. Email jobs@vectorline.example</p>"
+ },
+ {
+  "id": 40000015,
+  "created_at": "2026-06-01T09:00:00Z",
+  "text": "PulseIQ | Backend Engineer | Austin, TX<p>Automate financial reporting workflows using Excel, VBA, and Python scripts. Email jobs@pulseiq.example</p>"
+ },
+ {
+  "id": 40000016,
+  "created_at": "2026-06-06T09:00:00Z",
+  "text": "Nimbus Labs | Full Stack Developer | Remote - US | competitive<p>Automate financial reporting workflows using Excel, VBA, and Python scripts. Email jobs@nimbuslabs.example</p>"
+ },
+ {
+  "id": 40000017,
+  "created_at": "2026-06-03T09:00:00Z",
+  "text": "StackForge | Business Intelligence Analyst | Remote / EU | $90k-$110k<p>Build React frontends backed by Node services; familiarity with TypeScript and GraphQL helpful. Email jobs@stackforge.example</p>"
+ },
+ {
+  "id": 40000018,
+  "created_at": "2026-06-06T09:00:00Z",
+  "text": "PulseIQ | Data Analyst | New York, NY<p>Automate financial reporting workflows using Excel, VBA, and Python scripts. Email jobs@pulseiq.example</p>"
+ },
+ {
+  "id": 40000019,
+  "created_at": "2026-06-03T09:00:00Z",
+  "text": "CloudPeak | Data Engineer | Worldwide | USD 100,000 - 130,000<p>Join our team to develop dashboards in Tableau, automate Excel reporting, and maintain ETL jobs. Email jobs@cloudpeak.example</p>"
+ },
+ {
+  "id": 40000020,
+  "created_at": "2026-06-08T09:00:00Z",
+  "text": "Datawise | Senior Python Developer | Remote - US | competitive<p>We are looking for someone to build data pipelines with Python and Pandas, write SQL against PostgreSQL, and deploy on AWS. Email jobs@datawise.example</p>"
+ },
+ {
+  "id": 40000021,
+  "created_at": "2026-06-03T09:00:00Z",
+  "text": "Ledgerly | Financial Data Analyst | Remote - US | competitive<p>Join our team to develop dashboards in Tableau, automate Excel reporting, and maintain ETL jobs. Email jobs@ledgerly.example</p>"
+ },
+ {
+  "id": 40000022,
+  "created_at": "2026-06-09T09:00:00Z",
+  "text": "PulseIQ | Senior Python Developer | Remote | competitive<p>Build React frontends backed by Node services; familiarity with TypeScript and GraphQL helpful. Email jobs@pulseiq.example</p>"
+ },
+ {
+  "id": 40000023,
+  "created_at": "2026-06-08T09:00:00Z",
+  "text": "StackForge | Senior Python Developer | Austin, TX | $90k-$110k<p>We are looking for someone to build data pipelines with Python and Pandas, write SQL against PostgreSQL, and deploy on AWS. Email jobs@stackforge.example</p>"
+ },
+ {
+  "id": 40000024,
+  "created_at": "2026-06-06T09:00:00Z",
+  "text": "FinSignal | Business Intelligence Analyst | Worldwide<p>Automate financial reporting workflows using Excel, VBA, and Python scripts. Email jobs@finsignal.example</p>"
+ },
+ {
+  "id": 40000025,
+  "created_at": "2026-06-08T09:00:00Z",
+  "text": "StackForge | Financial Data Analyst | Worldwide<p>Automate financial reporting workflows using Excel, VBA, and Python scripts. Email jobs@stackforge.example</p>"
+ },
+ {
+  "id": 40000026,
+  "created_at": "2026-06-05T09:00:00Z",
+  "text": "FinSignal | Business Intelligence Analyst | Remote / EU | USD 100,000 - 130,000<p>Build React frontends backed by Node services; familiarity with TypeScript and GraphQL helpful. Email jobs@finsignal.example</p>"
+ },
+ {
+  "id": 40000027,
+  "created_at": "2026-06-05T09:00:00Z",
+  "text": "Metricly | Business Intelligence Analyst | Worldwide | $90k-$110k<p>We are looking for someone to build data pipelines with Python and Pandas, write SQL against PostgreSQL, and deploy on AWS. Email jobs@metricly.example</p>"
+ },
+ {
+  "id": 40000028,
+  "created_at": "2026-06-03T09:00:00Z",
+  "text": "Brightloop | Full Stack Developer | New York, NY | USD 100,000 - 130,000<p>We are looking for someone to build data pipelines with Python and Pandas, write SQL against PostgreSQL, and deploy on AWS. Email jobs@brightloop.example</p>"
+ },
+ {
+  "id": 40000029,
+  "created_at": "2026-06-07T09:00:00Z",
+  "text": "FinSignal | Data Engineer | Remote / EU | $90k-$110k<p>We are looking for someone to build data pipelines with Python and Pandas, write SQL against PostgreSQL, and deploy on AWS. Email jobs@finsignal.example</p>"
+ }
+]

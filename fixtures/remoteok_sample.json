@@ -1,0 +1,649 @@
+[
+ {
+  "legal": "API terms: data is public; attribute remoteok.com. This fixture is synthetic sample data shaped like the live API for offline demos/tests."
+ },
+ {
+  "id": "100000",
+  "position": "Full Stack Developer",
+  "company": "Brightloop",
+  "location": "Remote - US",
+  "salary_min": 60000,
+  "salary_max": 90000,
+  "tags": [
+   "javascript",
+   "react",
+   "node"
+  ],
+  "description": "Automate financial reporting workflows using Excel, VBA, and Python scripts.",
+  "date": "2026-05-23T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100000"
+ },
+ {
+  "id": "100001",
+  "position": "Data Analyst",
+  "company": "Brightloop",
+  "location": "Remote - US",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "python",
+   "pandas",
+   "sql"
+  ],
+  "description": "Automate financial reporting workflows using Excel, VBA, and Python scripts.",
+  "date": "2026-05-16T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100001"
+ },
+ {
+  "id": "100002",
+  "position": "Data Engineer",
+  "company": "StackForge",
+  "location": "Austin, TX",
+  "salary_min": 130000,
+  "salary_max": 170000,
+  "tags": [
+   "python",
+   "pandas",
+   "sql"
+  ],
+  "description": "Join our team to develop dashboards in Tableau, automate Excel reporting, and maintain ETL jobs.",
+  "date": "2026-05-23T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100002"
+ },
+ {
+  "id": "100003",
+  "position": "Backend Engineer",
+  "company": "Brightloop",
+  "location": "New York, NY",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "excel",
+   "vba",
+   "finance"
+  ],
+  "description": "We are looking for someone to build data pipelines with Python and Pandas, write SQL against PostgreSQL, and deploy on AWS.",
+  "date": "2026-05-21T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100003"
+ },
+ {
+  "id": "100004",
+  "position": "Senior Python Developer",
+  "company": "Vectorline",
+  "location": "Remote / EU",
+  "salary_min": 110000,
+  "salary_max": 130000,
+  "tags": [
+   "excel",
+   "vba",
+   "finance"
+  ],
+  "description": "We are looking for someone to build data pipelines with Python and Pandas, write SQL against PostgreSQL, and deploy on AWS.",
+  "date": "2026-05-27T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100004"
+ },
+ {
+  "id": "100005",
+  "position": "Financial Data Analyst",
+  "company": "Quanta Systems",
+  "location": "Austin, TX",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "javascript",
+   "react",
+   "node"
+  ],
+  "description": "We are looking for someone to build data pipelines with Python and Pandas, write SQL against PostgreSQL, and deploy on AWS.",
+  "date": "2026-05-31T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100005"
+ },
+ {
+  "id": "100006",
+  "position": "Full Stack Developer",
+  "company": "CloudPeak",
+  "location": "Remote - US",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "excel",
+   "vba",
+   "finance"
+  ],
+  "description": "You will design REST APIs in Django, optimize PostgreSQL queries, and own our Docker-based deploys.",
+  "date": "2026-05-24T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100006"
+ },
+ {
+  "id": "100007",
+  "position": "Backend Engineer",
+  "company": "Quanta Systems",
+  "location": "New York, NY",
+  "salary_min": 120000,
+  "salary_max": 150000,
+  "tags": [
+   "javascript",
+   "react",
+   "node"
+  ],
+  "description": "Automate financial reporting workflows using Excel, VBA, and Python scripts.",
+  "date": "2026-05-30T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100007"
+ },
+ {
+  "id": "100008",
+  "position": "Data Engineer",
+  "company": "FinSignal",
+  "location": "Remote / EU",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "sql",
+   "tableau",
+   "excel"
+  ],
+  "description": "Build React frontends backed by Node services; familiarity with TypeScript and GraphQL helpful.",
+  "date": "2026-05-20T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100008"
+ },
+ {
+  "id": "100009",
+  "position": "Data Engineer",
+  "company": "Datawise",
+  "location": "New York, NY",
+  "salary_min": 60000,
+  "salary_max": 110000,
+  "tags": [
+   "sql",
+   "tableau",
+   "excel"
+  ],
+  "description": "Automate financial reporting workflows using Excel, VBA, and Python scripts.",
+  "date": "2026-05-20T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100009"
+ },
+ {
+  "id": "100010",
+  "position": "Business Intelligence Analyst",
+  "company": "Ledgerly",
+  "location": "Worldwide",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "python",
+   "machine learning",
+   "tensorflow"
+  ],
+  "description": "Join our team to develop dashboards in Tableau, automate Excel reporting, and maintain ETL jobs.",
+  "date": "2026-05-17T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100010"
+ },
+ {
+  "id": "100011",
+  "position": "Financial Data Analyst",
+  "company": "Ledgerly",
+  "location": "Austin, TX",
+  "salary_min": 110000,
+  "salary_max": 160000,
+  "tags": [
+   "python",
+   "aws",
+   "docker"
+  ],
+  "description": "Automate financial reporting workflows using Excel, VBA, and Python scripts.",
+  "date": "2026-05-25T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100011"
+ },
+ {
+  "id": "100012",
+  "position": "Senior Python Developer",
+  "company": "CloudPeak",
+  "location": "Remote - US",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "excel",
+   "vba",
+   "finance"
+  ],
+  "description": "Automate financial reporting workflows using Excel, VBA, and Python scripts.",
+  "date": "2026-05-12T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100012"
+ },
+ {
+  "id": "100013",
+  "position": "QA Automation Engineer",
+  "company": "Nimbus Labs",
+  "location": "Austin, TX",
+  "salary_min": 140000,
+  "salary_max": 160000,
+  "tags": [
+   "javascript",
+   "react",
+   "node"
+  ],
+  "description": "Build React frontends backed by Node services; familiarity with TypeScript and GraphQL helpful.",
+  "date": "2026-05-27T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100013"
+ },
+ {
+  "id": "100014",
+  "position": "Data Analyst",
+  "company": "Nimbus Labs",
+  "location": "Remote / EU",
+  "salary_min": 120000,
+  "salary_max": 150000,
+  "tags": [
+   "python",
+   "machine learning",
+   "tensorflow"
+  ],
+  "description": "Automate financial reporting workflows using Excel, VBA, and Python scripts.",
+  "date": "2026-05-15T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100014"
+ },
+ {
+  "id": "100015",
+  "position": "Full Stack Developer",
+  "company": "PulseIQ",
+  "location": "Austin, TX",
+  "salary_min": 80000,
+  "salary_max": 110000,
+  "tags": [
+   "python",
+   "aws",
+   "docker"
+  ],
+  "description": "Automate financial reporting workflows using Excel, VBA, and Python scripts.",
+  "date": "2026-05-26T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100015"
+ },
+ {
+  "id": "100016",
+  "position": "Business Intelligence Analyst",
+  "company": "Datawise",
+  "location": "Remote",
+  "salary_min": 120000,
+  "salary_max": 160000,
+  "tags": [
+   "python",
+   "machine learning",
+   "tensorflow"
+  ],
+  "description": "Join our team to develop dashboards in Tableau, automate Excel reporting, and maintain ETL jobs.",
+  "date": "2026-05-11T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100016"
+ },
+ {
+  "id": "100017",
+  "position": "Financial Data Analyst",
+  "company": "CloudPeak",
+  "location": "Remote",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "javascript",
+   "react",
+   "node"
+  ],
+  "description": "Automate financial reporting workflows using Excel, VBA, and Python scripts.",
+  "date": "2026-05-14T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100017"
+ },
+ {
+  "id": "100018",
+  "position": "Business Intelligence Analyst",
+  "company": "Metricly",
+  "location": "Remote - US",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "excel",
+   "vba",
+   "finance"
+  ],
+  "description": "Join our team to develop dashboards in Tableau, automate Excel reporting, and maintain ETL jobs.",
+  "date": "2026-05-27T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100018"
+ },
+ {
+  "id": "100019",
+  "position": "Full Stack Developer",
+  "company": "Ledgerly",
+  "location": "Worldwide",
+  "salary_min": 100000,
+  "salary_max": 140000,
+  "tags": [
+   "python",
+   "django",
+   "postgresql"
+  ],
+  "description": "We are looking for someone to build data pipelines with Python and Pandas, write SQL against PostgreSQL, and deploy on AWS.",
+  "date": "2026-05-17T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100019"
+ },
+ {
+  "id": "100020",
+  "position": "Machine Learning Engineer",
+  "company": "Datawise",
+  "location": "Austin, TX",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "sql",
+   "tableau",
+   "excel"
+  ],
+  "description": "We are looking for someone to build data pipelines with Python and Pandas, write SQL against PostgreSQL, and deploy on AWS.",
+  "date": "2026-05-12T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100020"
+ },
+ {
+  "id": "100021",
+  "position": "Data Engineer",
+  "company": "CloudPeak",
+  "location": "Remote",
+  "salary_min": 60000,
+  "salary_max": 100000,
+  "tags": [],
+  "description": "Join our team to develop dashboards in Tableau, automate Excel reporting, and maintain ETL jobs.",
+  "date": "2026-05-18T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100021"
+ },
+ {
+  "id": "100022",
+  "position": "QA Automation Engineer",
+  "company": "FinSignal",
+  "location": "Worldwide",
+  "salary_min": 100000,
+  "salary_max": 150000,
+  "tags": [
+   "python",
+   "django",
+   "postgresql"
+  ],
+  "description": "Help us scale machine learning models with TensorFlow and Python; experience with scikit-learn a plus.",
+  "date": "2026-05-16T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100022"
+ },
+ {
+  "id": "100023",
+  "position": "DevOps Engineer",
+  "company": "Quanta Systems",
+  "location": "Remote / EU",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "python",
+   "pandas",
+   "sql"
+  ],
+  "description": "Build React frontends backed by Node services; familiarity with TypeScript and GraphQL helpful.",
+  "date": "2026-05-30T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100023"
+ },
+ {
+  "id": "100024",
+  "position": "Senior Python Developer",
+  "company": "Ledgerly",
+  "location": "Worldwide",
+  "salary_min": 80000,
+  "salary_max": 120000,
+  "tags": [
+   "javascript",
+   "react",
+   "node"
+  ],
+  "description": "Join our team to develop dashboards in Tableau, automate Excel reporting, and maintain ETL jobs.",
+  "date": "2026-05-16T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100024"
+ },
+ {
+  "id": "100025",
+  "position": "Business Intelligence Analyst",
+  "company": "FinSignal",
+  "location": "Remote / EU",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "python",
+   "django",
+   "postgresql"
+  ],
+  "description": "Join our team to develop dashboards in Tableau, automate Excel reporting, and maintain ETL jobs.",
+  "date": "2026-05-12T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100025"
+ },
+ {
+  "id": "100026",
+  "position": "Senior Python Developer",
+  "company": "PulseIQ",
+  "location": "Austin, TX",
+  "salary_min": 80000,
+  "salary_max": 100000,
+  "tags": [
+   "sql",
+   "tableau",
+   "excel"
+  ],
+  "description": "Join our team to develop dashboards in Tableau, automate Excel reporting, and maintain ETL jobs.",
+  "date": "2026-05-23T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100026"
+ },
+ {
+  "id": "100027",
+  "position": "DevOps Engineer",
+  "company": "Datawise",
+  "location": "Remote - US",
+  "salary_min": 100000,
+  "salary_max": 150000,
+  "tags": [],
+  "description": "Help us scale machine learning models with TensorFlow and Python; experience with scikit-learn a plus.",
+  "date": "2026-05-18T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100027"
+ },
+ {
+  "id": "100028",
+  "position": "Full Stack Developer",
+  "company": "Ledgerly",
+  "location": "Worldwide",
+  "salary_min": 140000,
+  "salary_max": 190000,
+  "tags": [
+   "python",
+   "machine learning",
+   "tensorflow"
+  ],
+  "description": "Join our team to develop dashboards in Tableau, automate Excel reporting, and maintain ETL jobs.",
+  "date": "2026-05-11T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100028"
+ },
+ {
+  "id": "100029",
+  "position": "Machine Learning Engineer",
+  "company": "Datawise",
+  "location": "Remote",
+  "salary_min": 60000,
+  "salary_max": 110000,
+  "tags": [
+   "python",
+   "aws",
+   "docker"
+  ],
+  "description": "We are looking for someone to build data pipelines with Python and Pandas, write SQL against PostgreSQL, and deploy on AWS.",
+  "date": "2026-05-26T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100029"
+ },
+ {
+  "id": "100030",
+  "position": "Backend Engineer",
+  "company": "CloudPeak",
+  "location": "Austin, TX",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [],
+  "description": "Join our team to develop dashboards in Tableau, automate Excel reporting, and maintain ETL jobs.",
+  "date": "2026-05-22T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100030"
+ },
+ {
+  "id": "100031",
+  "position": "Financial Data Analyst",
+  "company": "Brightloop",
+  "location": "Austin, TX",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "javascript",
+   "react",
+   "node"
+  ],
+  "description": "Help us scale machine learning models with TensorFlow and Python; experience with scikit-learn a plus.",
+  "date": "2026-05-31T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100031"
+ },
+ {
+  "id": "100032",
+  "position": "Full Stack Developer",
+  "company": "Brightloop",
+  "location": "Worldwide",
+  "salary_min": 120000,
+  "salary_max": 160000,
+  "tags": [
+   "excel",
+   "vba",
+   "finance"
+  ],
+  "description": "Join our team to develop dashboards in Tableau, automate Excel reporting, and maintain ETL jobs.",
+  "date": "2026-05-31T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100032"
+ },
+ {
+  "id": "100033",
+  "position": "Machine Learning Engineer",
+  "company": "CloudPeak",
+  "location": "Remote",
+  "salary_min": 140000,
+  "salary_max": 190000,
+  "tags": [
+   "javascript",
+   "react",
+   "node"
+  ],
+  "description": "We are looking for someone to build data pipelines with Python and Pandas, write SQL against PostgreSQL, and deploy on AWS.",
+  "date": "2026-05-27T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100033"
+ },
+ {
+  "id": "100034",
+  "position": "Full Stack Developer",
+  "company": "FinSignal",
+  "location": "New York, NY",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "sql",
+   "tableau",
+   "excel"
+  ],
+  "description": "You will design REST APIs in Django, optimize PostgreSQL queries, and own our Docker-based deploys.",
+  "date": "2026-05-19T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100034"
+ },
+ {
+  "id": "100035",
+  "position": "QA Automation Engineer",
+  "company": "Vectorline",
+  "location": "New York, NY",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "python",
+   "pandas",
+   "sql"
+  ],
+  "description": "Build React frontends backed by Node services; familiarity with TypeScript and GraphQL helpful.",
+  "date": "2026-05-27T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100035"
+ },
+ {
+  "id": "100036",
+  "position": "Data Analyst",
+  "company": "FinSignal",
+  "location": "New York, NY",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "javascript",
+   "react",
+   "node"
+  ],
+  "description": "Build React frontends backed by Node services; familiarity with TypeScript and GraphQL helpful.",
+  "date": "2026-05-27T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100036"
+ },
+ {
+  "id": "100037",
+  "position": "Full Stack Developer",
+  "company": "Harborview Tech",
+  "location": "Remote - US",
+  "salary_min": 0,
+  "salary_max": 0,
+  "tags": [
+   "sql",
+   "tableau",
+   "excel"
+  ],
+  "description": "Build React frontends backed by Node services; familiarity with TypeScript and GraphQL helpful.",
+  "date": "2026-05-30T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100037"
+ },
+ {
+  "id": "100038",
+  "position": "Full Stack Developer",
+  "company": "Datawise",
+  "location": "Remote",
+  "salary_min": 140000,
+  "salary_max": 190000,
+  "tags": [
+   "python",
+   "pandas",
+   "sql"
+  ],
+  "description": "We are looking for someone to build data pipelines with Python and Pandas, write SQL against PostgreSQL, and deploy on AWS.",
+  "date": "2026-05-20T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100038"
+ },
+ {
+  "id": "100039",
+  "position": "Backend Engineer",
+  "company": "Vectorline",
+  "location": "Remote / EU",
+  "salary_min": 110000,
+  "salary_max": 160000,
+  "tags": [
+   "javascript",
+   "react",
+   "node"
+  ],
+  "description": "We are looking for someone to build data pipelines with Python and Pandas, write SQL against PostgreSQL, and deploy on AWS.",
+  "date": "2026-05-14T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/100039"
+ },
+ {
+  "id": "999999",
+  "position": "Full Stack Developer",
+  "company": "Brightloop",
+  "location": "Remote - US",
+  "salary_min": 60000,
+  "salary_max": 90000,
+  "tags": [
+   "javascript",
+   "react",
+   "node"
+  ],
+  "description": "Automate financial reporting workflows using Excel, VBA, and Python scripts.",
+  "date": "2026-05-23T12:00:00+00:00",
+  "url": "https://remoteok.com/remote-jobs/999999"
+ }
+]
